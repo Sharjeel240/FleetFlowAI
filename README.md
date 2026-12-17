@@ -2,10 +2,13 @@
 
 A local logistics-demand and resource-allocation MVP for Hyderabad. The Flask service stores delivery-zone data in SQLite, forecasts the next hour by blending recent order history/trend with the current snapshot, detects capacity shortages, and recommends vehicle transfers. The delay estimate is a simple illustrative metric: demand-weighted zone delivery time plus a backlog penalty proportional to uncovered orders. These are sample data and transparent heuristics, not live feeds or a trained AI model. The React dashboard displays those results, a zoomable Leaflet/OpenStreetMap map with a Google Maps link, and a working 3× demand simulation.
 
-##Team Name 
+## Team Name
+
 Blue Arceus
-##PS_ID 
-3.2 – Surge-Demand Resource Allocation
+
+## PS_ID
+
+3.2 – Surge-Demand Resource AllocatioN
 
 
 ## Requirements
