@@ -1,0 +1,6 @@
+node_modules/
+dist/
+server/__pycache__/
+server/.venv/
+server/fleetflow.db
+*.py[cod]
